@@ -41,3 +41,18 @@ Collection Framework
     * copyOf​(Collection<? extends E> coll)
 * java.util.Map
     * copyOf​(Map<? extends K, ? extends V> map)
+
+Stream API
+-----------
+
+詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/StreamTest.java)を参照してください。
+
+### 不変コレクションの作成
+
+ストリームから不変コレクションを作成するのが容易になりました。
+
+* java.util.stream.Collectors
+    * toUnmodifiableList()
+    * toUnmodifiableMap​(Function<? super T,? extends K> keyMapper, Function<? super T,? extends U> valueMapper)
+    * toUnmodifiableMap​(Function<? super T,? extends K> keyMapper, Function<? super T,? extends U> valueMapper, BinaryOperator<U> mergeFunction)
+    * toUnmodifiableSet()

@@ -4,3 +4,5 @@
 -----
 
 * [JDK のリリースについて](jdk-release)
+* Java 10
+    * [JEP](java10/jep)

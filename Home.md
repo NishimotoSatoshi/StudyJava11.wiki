@@ -3,6 +3,6 @@
 目次
 -----
 
-* [JDK のリリースについて](jdk-release)
+* [JDK のリリースについて](JDK-のリリースについて)
 * Java 10
     * [JEP](java10-jep)

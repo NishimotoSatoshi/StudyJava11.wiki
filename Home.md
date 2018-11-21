@@ -5,4 +5,5 @@
 
 * [JDK のリリースについて](JDK-のリリースについて)
 * Java 10
-    * [JEP](java10-jep)
+    * [JEP](Java10-JEP)
+    * [API](Java10-API)

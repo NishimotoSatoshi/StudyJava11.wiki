@@ -36,11 +36,11 @@ Collection Framework
 ただし、要素そのものは複製されません。
 
 * java.util.List
-    * copyOf​(Collection<? extends E> coll)
+    * copyOf​(Collection&lt;? extends E&gt; coll)
 * java.util.Set
-    * copyOf​(Collection<? extends E> coll)
+    * copyOf​(Collection&lt;? extends E&gt; coll)
 * java.util.Map
-    * copyOf​(Map<? extends K, ? extends V> map)
+    * copyOf​(Map&lt;? extends K, ? extends V&gt; map)
 
 Stream API
 -----------
@@ -53,6 +53,11 @@ Stream API
 
 * java.util.stream.Collectors
     * toUnmodifiableList()
-    * toUnmodifiableMap​(Function<? super T,? extends K> keyMapper, Function<? super T,? extends U> valueMapper)
-    * toUnmodifiableMap​(Function<? super T,? extends K> keyMapper, Function<? super T,? extends U> valueMapper, BinaryOperator<U> mergeFunction)
+    * toUnmodifiableMap​(
+        Function&lt;? super T,? extends K&gt; keyMapper,
+        Function&lt;? super T,? extends U&gt; valueMapper)
+    * toUnmodifiableMap​(
+        Function&lt;? super T,? extends K&gt; keyMapper,
+        Function&lt;? super T,? extends U&gt; valueMapper,
+        BinaryOperator&lt;U&gt; mergeFunction)
     * toUnmodifiableSet()

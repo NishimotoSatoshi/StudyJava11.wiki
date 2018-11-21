@@ -29,7 +29,7 @@ Collection Framework
 
 詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/CollectionTest.java)を参照してください。
 
-### スナップショットの作成
+### 変更不可能な複製
 
 これまで、コレクションをラッピングして不変オブジェクトにすることはできましたが、
 スナップショットとして、コレクションを複製した上で不変オブジェクト化することができるようになりました。

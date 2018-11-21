@@ -33,7 +33,7 @@ G1 GC において、フル GC が高速化のために並列化されました�
 [312: Thread-Local Handshakes](https://openjdk.java.net/jeps/312)
 ------------------------------------------------------------------
 
-グローバル VM セーフポイントを実行せずに、スレッド上でコールバックを実行可能になったようです。
+グローバル VM セーフポイントを実行せずに、スレッド上でコールバックを実行可能になりました。
 これによってスレッド操作が改善するようです。
 
 [313: Remove the Native-Header Generation Tool (javah)](https://openjdk.java.net/jeps/313)

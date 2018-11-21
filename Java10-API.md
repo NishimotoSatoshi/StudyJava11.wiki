@@ -23,3 +23,21 @@ Charset オブジェクトが指定できるようにオーバーロードされ
     * PrintWriter​(File file, Charset charset)
     * PrintWriter​(OutputStream out, boolean autoFlush, Charset charset)
     * PrintWriter​(String fileName, Charset charset)
+
+Collection Framework
+---------------------
+
+詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/CollectionTest.java)を参照してください。
+
+### スナップショットの作成
+
+これまで、コレクションをラッピングして不変オブジェクトにすることはできましたが、
+スナップショットとして、コレクションを複製した上で不変オブジェクト化することができるようになりました。
+ただし、要素そのものは複製されません。
+
+* java.util.List
+    * copyOf​(Collection<? extends E> coll)
+* java.util.Set
+    * copyOf​(Collection<? extends E> coll)
+* java.util.Map
+    * copyOf​(Map<? extends K, ? extends V> map)

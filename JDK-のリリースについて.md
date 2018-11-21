@@ -1,7 +1,7 @@
 JDK のリリースが大きく変わりました。
 
 今後、無償 JDK は
-["GNU General Public License, version 2, with the Classpath Exception (GPLv2+CE)"](https://openjdk.java.net/legal/gplv2+ce.html)
+[“GNU General Public License, version 2, with the Classpath Exception” (GPLv2+CE)](https://openjdk.java.net/legal/gplv2+ce.html)
 となり、OpenJDK がライセンス・オーナーとなります。
 Oracle もこれまで通り、有償／無償、両方の JDK をリリースしますが、リリース方法が変わります（後述）。
 

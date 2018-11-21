@@ -3,8 +3,15 @@ Java 10 で実現した JDK 機能拡張提案 (JEP) は以下の通りです。
 [286: Local-Variable Type Inference](https://openjdk.java.net/jeps/286)
 ------------------------------------------------------------------------
 
+ローカル変数の宣言時に `var` を記述することで、宣言する変数の型を省略することが可能になりました。
+ただし、初期値によって型が推論可能である必要があります。
+詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/jep/Jep286.java) を参照してください。
+
 [296: Consolidate the JDK Forest into a Single Repository](https://openjdk.java.net/jeps/296)
 ----------------------------------------------------------------------------------------------
+
+JDK リポジトリが 1 つにまとめられたようです。
+これで複数のプロジェクトにまたがる同期的な更新が容易になるとのことです。
 
 [304: Garbage-Collector Interface](https://openjdk.java.net/jeps/304)
 ----------------------------------------------------------------------

@@ -5,8 +5,10 @@ Java IO
 
 ### Reader から Writer への移送
 
-java.io.Reader に `transferTo​(Writer out)` というメソッドが実装されました。
-これで、Reader から取得する値を、メソッド 1 つで全て Writer に移送することができるようになりました。
+Reader から取得する値を、メソッド 1 つで全て Writer に移送することができるようになりました。
+
+* java.io.Reader
+    * transferTo​(Writer out)
 
 ### Charset の指定
 

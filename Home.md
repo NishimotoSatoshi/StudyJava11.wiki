@@ -6,4 +6,4 @@
 目次
 -----
 
-* [JDK のリリース](jdk-release)
+* [JDK のリリースについて](jdk-release)

@@ -63,3 +63,17 @@ Stream API
         Function&lt;? super T,? extends U&gt; valueMapper,
         BinaryOperator&lt;U&gt; mergeFunction)
     * toUnmodifiableSet()
+
+Optional
+---------
+
+詳細は、[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/OptionalTest.java)を参照してください。
+
+### 値か存在しない場合は例外がスローされることを明示
+
+Optional に `orElseThrow()` が実装されました。
+`get()` と実質的に同じ振る舞いをしますが、値が存在しない場合は例外がスローされることをメソッド名で明示しているため、
+今後はこちらを使うべきという議論もあるようです。
+
+* java.util.Optional
+    * orElseThrow()

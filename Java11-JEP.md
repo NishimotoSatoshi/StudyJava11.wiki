@@ -1,17 +1,45 @@
+Java 11 で実現した JDK 機能拡張提案 (JEP) は以下の通りです。
+
 [181: Nest-Based Access Control](https://openjdk.java.net/jeps/181)
 --------------------------------------------------------------------
+
+内部クラスから、その定義クラス（外部クラス）の private メソッドを呼び出す時の仕様が変更されています。
+なお、プログラミング記述上の変化はありません。
 
 [309: Dynamic Class-File Constants](https://openjdk.java.net/jeps/309)
 -----------------------------------------------------------------------
 
+Constant Dynamic (condy) と呼ばれる機能です。
+コンパイル時にはまだ確定していない値を、Constant Pool に格納できます。
+ただし Java 11 では、システムプロパティの値を変更しないと使用できません。
+
 [315: Improve Aarch64 Intrinsics](https://openjdk.java.net/jeps/315)
 ---------------------------------------------------------------------
+
+Aarch64 に関して、三角関数の改善を行ったようです。
 
 [318: Epsilon: A No-Op Garbage Collector](https://openjdk.java.net/jeps/318)
 -----------------------------------------------------------------------------
 
+イプシロン GC という、何もしない GC が実装されました。
+性能試験などで CG を計測範囲に入れたくない時や、
+実行後に JVM を終了するクライアントやサーバーレスなどで利用できるかもしれません。
+
 [320: Remove the Java EE and CORBA Modules](https://openjdk.java.net/jeps/320)
 -------------------------------------------------------------------------------
+
+以下のモジュールが削除されました。
+削除されたモジュールは、今後、JakartaEE に移管されるようです。
+
+* java.xml.ws
+* java.xml.bind
+* java.activation
+* java.xml.ws.annotation
+* java.corba
+* java.transaction
+* java.se.ee
+* jdk.xml.ws
+* jdk.xml.bind
 
 [321: HTTP Client (Standard)](https://openjdk.java.net/jeps/321)
 -----------------------------------------------------------------

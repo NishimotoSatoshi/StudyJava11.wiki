@@ -95,12 +95,21 @@ TLS の暗号方式である ChaCha20-Poly1305 が実装されました。
 -----------------------------------------------------------------------------
 
 [RFC8446](https://tools.ietf.org/html/rfc8446) の実装です。
+TLS 1.3 がサポートされました。
 
 [333: ZGC: A Scalable Low-Latency Garbage Collector (Experimental)](https://openjdk.java.net/jeps/333)
 -------------------------------------------------------------------------------------------------------
 
+ZGC という、低遅延の GC が試験的に実装されました。
+非常に大きいサイズのヒープを処理でき、停止時間は 10 ミリ秒以内ということです。
+
 [335: Deprecate the Nashorn JavaScript Engine](https://openjdk.java.net/jeps/335)
 ----------------------------------------------------------------------------------
 
+JavaScript エンジンである Nashorn が非推奨になりました。
+代替として、[GraalJS](https://github.com/graalvm/graaljs) の利用が提案されています。
+
 [336: Deprecate the Pack200 Tools and API](https://openjdk.java.net/jeps/336)
 ------------------------------------------------------------------------------
+
+圧縮スキーマのひとつである Pack200 の API が非推奨になりました。

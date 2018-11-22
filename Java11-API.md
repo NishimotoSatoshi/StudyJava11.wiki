@@ -47,3 +47,20 @@ Java IO & NIO
 
 詳細は、[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java11/api/JavaIoTest.java)を参照してください。
 
+### パスの生成メソッドがパス自身に実装
+
+Path クラスに `of​(String first, String... more)` が実装されました。
+パスを生成する時は、これを使うのが一番分かりやすいと思います。
+
+* java.nio.file.Path
+    * of​(String first, String... more)
+
+### 文字列の読み書きを簡易化
+
+Files クラスに、ファイルへの文字列読み込み・書き込みを簡単に行えるメソッドが追加されました。
+
+* java.nio.file.Files
+    * readString​(Path path)
+    * readString​(Path path, Charset cs)
+    * writeString​(Path path, CharSequence csq, Charset cs, OpenOption... options)
+    * writeString​(Path path, CharSequence csq, OpenOption... options)

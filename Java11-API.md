@@ -3,16 +3,14 @@ Java Lang
 
 詳細は、[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java11/api/LangTest.java)を参照してください。
 
-文字列の繰り返しを作成
----------------------
+### 文字列の繰り返しを作成
 
 文字列を指定回数繰り返すメソッドが追加されました。
 
 * java.lang.String
     * repeat​(int count)
 
-トリミングを拡大
-----------------
+### トリミングを拡大
 
 `Character.isWhitespace()` に該当する全てのホワイトスペース文字をトリミング対象とするメソッドが追加されました。
 
@@ -21,16 +19,14 @@ Java Lang
     * stripLeading()
     * stripTrailing()
 
-文字列がホワイトスペース文字のみで構成されていることを判定
-------------------------------------------------------
+### 文字列がホワイトスペース文字のみで構成されていることを判定
 
 文字列がホワイトスペース文字のみで構成されていることを判定するメソッドが追加されました。
 
 * java.lang.String
     * isBlank()
 
-文字列を改行文字で分割したストリームを作成
-----------------------------------------
+### 文字列を改行文字で分割したストリームを作成
 
 文字列を `\r`、`\n`、`\r\n` で分割した文字列ストリームを作成するメソッドが追加されました。
 複数行テキストを処理する時に便利です。
@@ -38,11 +34,16 @@ Java Lang
 * java.lang.String
     * lines()
 
-コードポイントを文字列に変換
---------------------------
+### コードポイントを文字列に変換
 
 整数のコードポイントを文字列に変換するメソッドが追加されました。
 サロゲートペアが容易に扱えるほか、一々 `char` にキャストしなくて済むのもありがたいです。
 
 * java.lang.Character
     * toString(int codePoint)
+
+Java IO & NIO
+--------------
+
+詳細は、[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java11/api/JavaIoTest.java)を参照してください。
+

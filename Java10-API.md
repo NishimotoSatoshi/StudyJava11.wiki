@@ -49,7 +49,7 @@ Stream API
 
 詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/StreamTest.java)を参照してください。
 
-### 不変コレクションの作成
+### ストリームから不変コレクションを作成
 
 ストリームから不変コレクションを作成するのが容易になりました。
 

@@ -1,8 +1,6 @@
 Java IO
 --------
 
-詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/JavaIoTest.java)を参照してください。
-
 ### Reader から Writer への移送
 
 Reader から取得する値を、メソッド 1 つで全て Writer に移送することができるようになりました。
@@ -29,8 +27,6 @@ Charset オブジェクトが指定できるようにオーバーロードされ
 Collection Framework
 ---------------------
 
-詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/CollectionTest.java)を参照してください。
-
 ### 変更不可能な複製
 
 これまで、コレクションをラッピングして不変オブジェクトにすることはできましたが、
@@ -46,8 +42,6 @@ Collection Framework
 
 Stream API
 -----------
-
-詳細は、[サンプルコード](/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/StreamTest.java)を参照してください。
 
 ### ストリームから不変コレクションを作成
 
@@ -66,8 +60,6 @@ Stream API
 
 Optional
 ---------
-
-詳細は、[サンプルコード](https://github.com/NishimotoSatoshi/StudyJava11/blob/master/study-java11/src/test/java/jp/co/opst/nishimoto_satoshi/study_java11/java10/api/OptionalTest.java)を参照してください。
 
 ### 値が存在しない場合は例外がスローされることをメソッド名に明示
 

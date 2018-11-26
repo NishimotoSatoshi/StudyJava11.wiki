@@ -77,3 +77,16 @@ Files クラスに、ファイルへの文字列読み込み・書き込みを�
     * FileWriter​(File file, Charset charset, boolean append)
     * FileWriter​(String fileName, Charset charset)
     * FileWriter​(String fileName, Charset charset, boolean append)
+
+### バイト配列の書き込みの容易化
+
+オフセットと長さを指定することなく、
+単にバイト配列を引き渡すだけで、バイト配列の書き込みができるメソッドが追加されました。
+
+* java.io.ByteArrayOutputStream
+    * writeBytes​(byte[] b)
+
+
+
+
+

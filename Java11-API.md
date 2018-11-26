@@ -64,3 +64,16 @@ Files クラスに、ファイルへの文字列読み込み・書き込みを�
     * readString​(Path path, Charset cs)
     * writeString​(Path path, CharSequence csq, Charset cs, OpenOption... options)
     * writeString​(Path path, CharSequence csq, OpenOption... options)
+
+### Charset の指定
+
+文字セット変換を行うのが容易になりました。
+
+* java.io.FileReader
+    * FileReader​(File file, Charset charset)
+    * FileReader​(String fileName, Charset charset)
+* java.io.FileWriter
+    * FileWriter​(File file, Charset charset)
+    * FileWriter​(File file, Charset charset, boolean append)
+    * FileWriter​(String fileName, Charset charset)
+    * FileWriter​(String fileName, Charset charset, boolean append)

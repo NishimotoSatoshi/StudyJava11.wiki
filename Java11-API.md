@@ -49,11 +49,12 @@ Java IO & NIO
 
 ### パスの生成メソッドがパス自身に実装
 
-Path クラスに `of​(String first, String... more)` が実装されました。
+Path クラス自身にインスタンス生成メソッドが実装されました。
 パスを生成する時は、これを使うのが一番分かりやすいと思います。
 
 * java.nio.file.Path
     * of​(String first, String... more)
+    * of​(URI uri)
 
 ### 文字列の読み書きを簡易化
 

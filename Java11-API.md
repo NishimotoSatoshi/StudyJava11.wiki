@@ -119,7 +119,8 @@ Collection Framework
 引数に配列コンストラクタ参照を指定できるメソッドが追加されました。
 これで「マジックナンバー 0」が消えて、少しコードがきれいにみえる気がします。
 
-// と言いますか、なんで `return toArray(generator.apply(size()));` じゃないんでしょうね……。
+// と言いますか、なんで `toArray​(IntFunction<T[]> generator)` の実装、<br>
+// `return toArray(generator.apply(size()));` じゃないんでしょうね……。<br>
 
 * java.util.Collection
     * toArray​(IntFunction<T[]> generator)

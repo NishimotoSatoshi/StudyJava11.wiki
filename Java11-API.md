@@ -148,4 +148,13 @@ boolean を返すメソッド参照の結果を逆転させるのが楽になり
 * java.util.function.Predicate
     * not​(Predicate<? super T> target)
 
+Regular Expression
+-------------------
 
+### 完全一致であることを判定する関数（述語）を提供
+
+パターンに完全位置することを判定する関数（述語）を提供するメソッドが追加されました。
+Stream::filterなどで正規表現を利用するのがより簡単になったと思います。
+
+* java.util.regex.Pattern
+    * asMatchPredicate()

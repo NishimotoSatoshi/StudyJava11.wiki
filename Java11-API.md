@@ -109,3 +109,17 @@ Files クラスに、ファイルへの文字列読み込み・書き込みを�
     * nullReader()
 * java.io.Writer
     * nullWriter()
+
+Collection Framework
+---------------------
+
+### 配列変換メソッドがきれいに
+
+今までの配列変換メソッドは引数に配列のインスタンスを指定してましたが、
+引数に配列コンストラクタ参照を指定できるメソッドが追加されました。
+これで「マジックナンバー 0」が消えて、少しコードがきれいにみえる気がします。
+
+// と言いますか、なんで `return toArray(generator.apply(size()));` じゃないんでしょうね……。
+
+* java.util.Collection
+    * toArray​(IntFunction<T[]> generator)

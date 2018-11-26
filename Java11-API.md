@@ -140,9 +140,9 @@ Optional
 Functional Interface
 ---------------------
 
-### Predicate の結果を逆転させる関数を提供
+### Predicate の結果を逆転させる関数（述語）を提供
 
-Predicate の結果を逆転させる関数を提供するメソッドが追加されました。
+Predicate の結果を逆転させる関数（述語）を提供するメソッドが追加されました。
 boolean を返すメソッド参照の結果を逆転させるのが楽になります。
 
 * java.util.function.Predicate

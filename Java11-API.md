@@ -120,3 +120,19 @@ Collection Framework
 
 * java.util.Collection
     * toArray​(IntFunction<T[]> generator)
+
+Optional
+---------
+
+### 値が存在しないことを判定
+
+値が存在しないことを判定するメソッドが追加されました。
+
+* java.util.Optional
+    * isEmpty()
+* java.util.OptionalInt
+    * isEmpty()
+* java.util.OptionalLong
+    * isEmpty()
+* java.util.OptionalDouble
+    * isEmpty()

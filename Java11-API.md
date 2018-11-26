@@ -96,6 +96,15 @@ Files クラスに、ファイルへの文字列読み込み・書き込みを�
 * java.io.InputStream
     * readNBytes​(int len)
 
+### 入出力のモックを提供
 
+何も入力しない、何も出力しない、入出力のモックを提供するメソッドが追加されました。
 
-
+* java.io.InputStream
+    * nullInputStream()
+* java.io.OutputStream
+    * nullOutputStream()
+* java.io.Reader
+    * nullReader()
+* java.io.Writer
+    * nullWriter()
